@@ -1,0 +1,64 @@
+{
+  "data": [
+    {
+      "UserId": 1,
+      "Id": 1,
+      "Title": "Introduction to Go",
+      "Body": "Go is an open-source programming language designed for simplicity and efficiency."
+    },
+    {
+      "UserId": 1,
+      "Id": 2,
+      "Title": "Concurrency in Go",
+      "Body": "Goroutines and channels make concurrency easy to handle in Go applications."
+    },
+    {
+      "UserId": 2,
+      "Id": 3,
+      "Title": "REST APIs with Go",
+      "Body": "Go’s net/http package allows developers to build scalable REST APIs quickly."
+    },
+    {
+      "UserId": 2,
+      "Id": 4,
+      "Title": "Error Handling",
+      "Body": "Error handling in Go is explicit and encourages writing clean, predictable code."
+    },
+    {
+      "UserId": 3,
+      "Id": 5,
+      "Title": "Structs and Interfaces",
+      "Body": "Structs and interfaces are the foundation of Go’s type system."
+    },
+    {
+      "UserId": 3,
+      "Id": 6,
+      "Title": "Go Routines",
+      "Body": "Go routines are lightweight threads used for concurrent execution."
+    },
+    {
+      "UserId": 4,
+      "Id": 7,
+      "Title": "Working with JSON",
+      "Body": "Go’s encoding/json package makes it simple to parse and generate JSON data."
+    },
+    {
+      "UserId": 4,
+      "Id": 8,
+      "Title": "Channels",
+      "Body": "Channels are used to communicate safely between goroutines."
+    },
+    {
+      "UserId": 5,
+      "Id": 9,
+      "Title": "Packages and Modules",
+      "Body": "Packages organize Go code, while modules handle dependencies."
+    },
+    {
+      "UserId": 5,
+      "Id": 10,
+      "Title": "Testing in Go",
+      "Body": "Go has a built-in testing package for writing unit and integration tests."
+    }
+  ]
+}
